@@ -1,5 +1,3 @@
-# Banner ads
-
 To show banner ads you need to add `NextBannerView` component to your UI.
 
 Add it to your layout XML file:
