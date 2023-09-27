@@ -1,4 +1,5 @@
 Since v.2.0.0 we renamed our product from InApp to Next. Breaking changes:
+
 1. Replaced all `InApp` prefixes with `Next`:
     * Renamed `InAppSdk` class to `NextSdk`;
     * `InAppBannerView` -> `NextBannerView`;
